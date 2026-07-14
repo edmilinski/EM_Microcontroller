@@ -1,0 +1,17 @@
+/************************************************/
+const int ledPin = 9;//the number of the LED pin
+/************************************************/
+void setup()
+{
+  pinMode(ledPin,OUTPUT);//initialize the digital pin as an output
+}
+/************************************************/
+//the loop routine runs over and over again forever
+void loop()
+{
+  digitalWrite(ledPin,HIGH);//turn the LED on 
+  delay(100);               //wait for half a second
+  digitalWrite(ledPin,LOW); //turn the LED off
+  delay(2000);               //wait for half a second
+}
+/*************************************************/
